@@ -1,4 +1,4 @@
-42 TIME — VERSION 1
+42 TIME — VERSION 1.1
 
 Installation Chrome (iPhone, Android, ordinateur)
 1. Décompresser ce dossier. Héberger tous les fichiers ensemble sur un hébergement HTTPS (par exemple GitHub Pages : créer un dépôt, ajouter les fichiers à sa racine, activer Pages dans Settings > Pages, sélectionner la branche main et /root).
@@ -12,3 +12,9 @@ Données : stockage local, export/import JSON. Aucune synchronisation officielle
 Chronomètre : le calcul se base sur les horodatages sauvegardés, même si le navigateur suspend le JavaScript. Les alertes ne sont pas garanties si l'application est fermée/verrouillée. Vibrations uniquement si support matériel et navigateur ; iPhone : retour visuel et son facultatif. Pas de notification système en arrière-plan.
 
 Les données ne sont pas envoyées sur un serveur. Sauvegarder régulièrement, notamment avant de supprimer l'application ou les données du navigateur.
+
+V1.1 • Compteur et congés
+Avant la mise à jour, exportez vos données dans Réglages. Gardez cette sauvegarde privée.
+Le solde initial se règle par mois en heures et minutes. Saisissez seulement les heures non enregistrées. Une nouvelle saisie remplace la précédente. Le solde ne crée aucune session et ne modifie pas les jours ou semaines.
+Dans Vacances, les anciennes périodes restent personnelles. Utilisez « Convertir en congé 42 » si nécessaire. Chaque date de congé 42 rapporte 5 h à minuit local, week-ends inclus. Deux périodes qui se recouvrent ne doublent pas ce crédit. Vos heures sur place s'ajoutent librement.
+Les totaux quotidiens et hebdomadaires incluent les crédits acquis. Le chronomètre mesure uniquement la présence réelle. Le simulateur déduit aussi les crédits futurs et évite les dates bloquées. Après modification, appliquez à nouveau le planning souhaité.
